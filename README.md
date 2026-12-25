@@ -1,4 +1,4 @@
-![Awesome Claude Code](assets/awesome-claude-code-banner.png)
+ ![Awesome Claude Code](assets/awesome-claude-code-banner.png)
 
 <!-- Awesome Claude Code -->
 
