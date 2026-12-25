@@ -1,6 +1,4 @@
- ![Awesome Claude Code](assets/awesome-claude-code-banner.png)
-
-<!-- Awesome Claude Code -->
+# JAVIS
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
